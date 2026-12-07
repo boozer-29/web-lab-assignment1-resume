@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-Data - Your Name</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Resume</a>
+        <a href="biodata.html" class="active">Bio-Data</a>
+    </nav>
+
+    <div class="page">
+        <header>
+            <div class="photo">YN</div>
+            <div>
+                <h1>Bio-Data</h1>
+                <p>Personal details of Your Name</p>
+            </div>
+        </header>
+
+        <div class="content">
+            <section>
+                <h2>Personal Details</h2>
+                <table>
+                    <tr><td>Full Name</td><td>Your Name</td></tr>
+                    <tr><td>Date of Birth</td><td>01 January 2005</td></tr>
+                    <tr><td>Age</td><td id="age"></td></tr>
+                    <tr><td>Gender</td><td>Male</td></tr>
+                    <tr><td>Nationality</td><td>Indian</td></tr>
+                    <tr><td>Religion</td><td>Hindu</td></tr>
+                    <tr><td>Blood Group</td><td>B+</td></tr>
+                    <tr><td>Height</td><td>5 ft 9 in</td></tr>
+                    <tr><td>Marital Status</td><td>Single</td></tr>
+                    <tr><td>Hobbies</td><td>Coding, Cricket, Music, Sneakers</td></tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>Family Details</h2>
+                <table>
+                    <tr><td>Father's Name</td><td>Father Name</td></tr>
+                    <tr><td>Father's Occupation</td><td>Business</td></tr>
+                    <tr><td>Mother's Name</td><td>Mother Name</td></tr>
+                    <tr><td>Mother's Occupation</td><td>Homemaker</td></tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>Contact Details</h2>
+                <table>
+                    <tr><td>Phone</td><td>+91 98765 43210</td></tr>
+                    <tr><td>Email</td><td>yourname@email.com</td></tr>
+                    <tr><td>Address</td><td>#12, 3rd Cross, Your Area, Bengaluru - 560049, Karnataka</td></tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>Declaration</h2>
+                <p>I hereby declare that the information given above is true to the best of my knowledge and belief.</p>
+                <p style="margin-top:15px;"><b>Place:</b> Bengaluru &nbsp;&nbsp; <b>Date:</b> <span id="today"></span></p>
+                <p style="text-align:right;"><b>(Your Name)</b></p>
+            </section>
+
+            <button id="printBtn">Print / Save as PDF</button>
+        </div>
+    </div>
+
+    <footer>&copy; 2026 Your Name</footer>
+</body>
+</html>

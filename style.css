@@ -1,0 +1,129 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #eef2f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Top navigation bar */
+nav {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 14px;
+    position: sticky;
+    top: 0;
+}
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 600;
+}
+nav a:hover, nav a.active { color: #38bdf8; }
+
+/* Main white card */
+.page {
+    max-width: 850px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* Header with photo circle and name */
+header {
+    background: linear-gradient(135deg, #0ea5e9, #6366f1);
+    color: white;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.photo {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: white;
+    color: #6366f1;
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+header h1 { font-size: 34px; }
+header p { opacity: 0.9; }
+
+.content { padding: 30px 35px; }
+
+section { margin-bottom: 28px; }
+section h2 {
+    color: #6366f1;
+    font-size: 20px;
+    border-bottom: 2px solid #e0e7ff;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+}
+
+.item { margin-bottom: 12px; }
+.item h3 { font-size: 16px; color: #1e293b; }
+.item .meta { font-size: 14px; color: #64748b; }
+
+ul { padding-left: 20px; }
+
+/* Skill bars (filled by jQuery) */
+.skill { margin-bottom: 10px; }
+.skill span { font-size: 14px; font-weight: 600; }
+.bar {
+    background-color: #e2e8f0;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.fill {
+    background: linear-gradient(to right, #0ea5e9, #6366f1);
+    height: 100%;
+    width: 0;
+}
+
+/* Bio-data table */
+table { width: 100%; border-collapse: collapse; }
+td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+td:first-child {
+    font-weight: 600;
+    color: #475569;
+    width: 35%;
+    background-color: #f8fafc;
+}
+
+button {
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+button:hover { background-color: #4f46e5; }
+
+footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    padding-bottom: 25px;
+}
+
+/* Hide navigation and buttons when printing */
+@media print {
+    nav, button, footer { display: none; }
+    body { background: white; }
+    .page { box-shadow: none; margin: 0; }
+}
